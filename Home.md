@@ -6,3 +6,31 @@ Flump runtimes have been written for a number of languages.
 * Haxe - [Flambe](https://github.com/aduros/flambe)
 * Java - [PlayN](https://github.com/threerings/playn)
 * Objective-C - [Betwixt](https://github.com/threerings/betwixt). (Built on top of [Sparrow](http://gamua.com/sparrow))
+
+## Supported Properties & Features
+
+Flump supports (/exports) the following DisplayObject/keyframe properties:
+
+* translation (x,y)
+* scale
+* skewX, skewY
+* rotation (via skewX/Y - either of these can be used as rotation)
+* Color Effect: alpha
+* visibility
+* tween easing - none, linear, easeIn, easeOut
+* frame labels
+
+These features are not currently supported, but could be:
+
+* Custom tween easing
+* Color Effects: brightness, tint, "advanced"
+* Scale-9 grid
+* Motion guide layers
+* Filters
+
+These features will probably never be supported:
+
+* Timeline scripting
+* Sound (this can be easily added on top of Flump with frame labels)
+* Text (Flash has its own text rendering engine that would be a huge effort to replicate)
+* Multiple symbols per layer (Flump's "one symbol per layer" rule simplifies the export process and doesn't put an undue burden on artists)
