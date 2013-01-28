@@ -6,6 +6,7 @@ Flump runtimes have been written for a number of languages.
 * Haxe - [Flambe](https://github.com/aduros/flambe)
 * Java - [PlayN](https://github.com/threerings/playn)
 * Objective-C - [Betwixt](https://github.com/threerings/betwixt). (Built on top of [Sparrow](http://gamua.com/sparrow))
+* Dart - [dartflash](https://github.com/bp74/dartflash)
 
 ## Supported Properties & Features
 
