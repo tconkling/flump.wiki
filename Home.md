@@ -10,7 +10,7 @@ Flump runtimes have been written for a number of languages.
 
 ## Supported Properties & Features
 
-Flump supports (/exports) the following DisplayObject/keyframe properties:
+#### Flump supports (/exports) the following DisplayObject/keyframe properties:
 
 * translation (x,y)
 * scale
@@ -21,7 +21,7 @@ Flump supports (/exports) the following DisplayObject/keyframe properties:
 * tween easing - none, linear, easeIn, easeOut
 * frame labels
 
-These features are not currently supported, but could be:
+#### These features are not currently supported, but could be:
 
 * Custom tween easing
 * Color Effects: brightness, tint, "advanced"
@@ -29,9 +29,15 @@ These features are not currently supported, but could be:
 * Motion guide layers
 * Filters
 
-These features will probably never be supported:
+#### These features will probably never be supported:
 
 * Timeline scripting
 * Sound (this can be easily added on top of Flump with frame labels)
 * Text (Flash has its own text rendering engine that would be a huge effort to replicate)
 * Multiple symbols per layer (Flump's "one symbol per layer" rule simplifies the export process and doesn't put an undue burden on artists)
+
+## FAQ
+
+#### Why doesn't Flump export symbol instance names?
+
+Flump uses layer names, instead of instance names, to name the objects in an exported animation, because instances can be renamed during an animation, which is behavior we don't want to support.
