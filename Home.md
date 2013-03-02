@@ -41,3 +41,7 @@ Flump runtimes have been written for a number of languages.
 #### Why doesn't Flump export symbol instance names?
 
 Flump uses layer names, instead of instance names, to name the objects in an exported animation, because instances can be renamed during an animation, which is behavior we don't want to support.
+
+#### Why are flipbooks required to be exported, even if they're used indirectly?
+
+The Flump exporter needs to be able to instantiate a flipbook in order to generate textures from each of its keyframes. A symbol must be marked for export in order for the exporter to instantiate. Flump parses non-flipbook movies entirely from XFL; no SWF instantiation is required.
