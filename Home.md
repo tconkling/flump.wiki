@@ -45,3 +45,7 @@ Flump uses layer names, instead of instance names, to name the objects in an exp
 #### Why are flipbooks required to be exported, even if they're used indirectly?
 
 The Flump exporter needs to be able to instantiate a flipbook in order to generate textures from each of its keyframes. A symbol must be marked for export in order for the exporter to instantiate. Flump parses non-flipbook movies entirely from XFL; no SWF instantiation is required.
+
+#### Can Flump's texture atlas file size be optimized?
+
+Yes - it's probably a good idea to run your texture atlas files through a PNG optimization tool like [pngcrush](http://pmt.sourceforge.net/pngcrush/) or [pngquant](http://pngquant.org/) as part of your game's build process.
