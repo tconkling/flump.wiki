@@ -36,6 +36,11 @@ Flump runtimes have been written for a number of languages.
 * Text (Flash has its own text rendering engine that would be a huge effort to replicate)
 * Multiple symbols per layer (Flump's "one symbol per layer" rule simplifies the export process and doesn't put an undue burden on artists)
 
+#### These features are intentionally not implemented by the runtime, to keep the API as simple and flexible as possible, but can easily be added by client code:
+
+* Looping (add "loopstart/loopend" labels to a movie; listen for frame label signals to be notified of loopend, and jump back to loopstart) 
+* Modifying animation speed (modify the value passed to ```Movie.advanceTime```)
+
 ## FAQ
 
 #### Why doesn't Flump export symbol instance names?
